@@ -2,7 +2,9 @@
 
 在 Minecraft 中迎战机器人部队，驾驶战争纵步者，或通过指挥终端远程接管机甲。
 
-本仓库提供版本说明、安装指南与问题反馈。项目为非官方玩家模组。
+**本项目由玩家制作，免费、非盈利。** 本模组为非官方 Minecraft 项目，未经 Mojang 或 Microsoft 批准，与两者无关联。项目也未获 Arrowhead Game Studios 或 Sony Interactive Entertainment 官方背书。
+
+**下载状态**　当前仅开放版本说明、安装指南与问题反馈。部分素材的公开分发范围仍在核对，暂未提供 JAR。GitHub 自动生成的源码压缩包只包含文档。
 
 ## 安装
 
